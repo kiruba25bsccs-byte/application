@@ -36,3 +36,8 @@ _
 
 
 git_add_.
+go[BACKSPACE]it_commit_-m_[RSHIFT]'3rd_commit[RSHIFT]'
+git_push_-u_origim[BACKSPACE]n_main.[UP][UP][UP][UP][DOWN]
+git_add_.
+git_commit_-m_[RSHIFT]'4th_commit[RSHIFT]'
+git_pu[BACKSPACE][BACKSPACE]pud[BACKSPACE]sh_-u_origin_main
